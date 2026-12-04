@@ -65,3 +65,7 @@ end SimulationResult;
 The first argument is the path to an omc executable, `OMMatlab('C:/OpenModelica/bin/omc.exe')`.
 
 To see the list of available OpenModelicaScripting API see    (https://www.openmodelica.org/doc/OpenModelicaUsersGuide/latest/scripting_api.html
+
+## License
+
+OMMatlab is licensed under the OpenModelica Run-time System Public License: you can choose the BSD New License (BSD-3-Clause), the GNU AGPL version 3 or the OSMC Public License (OSMC-PL) version 1.8. See [OSMC-Runtime-License.txt](OSMC-Runtime-License.txt) and [OSMC-License.txt](OSMC-License.txt).
